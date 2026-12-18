@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.20.5.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.5.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.20.6.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.6.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -87,7 +87,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 - Beide Panels im HUD-Editor verschiebbar, Preise wahlweise Sell Offer oder Instant Sell
 
 **Slayer Profit Tracker** (wie bei SkyHanni)
-- Zählt Slayer-Drops (Inventar, Sacks und Shards aus der Hunting Box), Mob-Kill-Coins, Spawn-Kosten und Bosse pro Slayer-Tier
+- Zählt Slayer-Drops (Inventar, Sacks und Attribute Shards mit Basar-Preis), Mob-Kill-Coins, Spawn-Kosten und Bosse pro Slayer-Tier
 - Profit, Profit/h und Uptime; **Session** und dauerhaft gespeichertes **Total**
 - Preise live: Bazaar (Instant Sell oder Sell Offer), sonst Lowest BIN, sonst NPC
 - Im Inventar Knöpfe zum Umschalten (Session/Total, Instant Sell/Sell Offer)
@@ -139,7 +139,7 @@ Das Menü gibt es auch über **Mod Menu → Yoshi → Zahnrad**.
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.20.5.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.5.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.20.6.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.6.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
