@@ -73,7 +73,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 - Eigenes Spielermodell breiter/schmaler und größer/kleiner, nur für dich sichtbar
 
 **Boss Focus**
-- Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), optional auch andere Spieler. Slayer-Bosse (auch fremde und die Dämonen des Inferno Demonlord) bleiben immer sichtbar
+- Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst
 - Cocoon-Ping auch für Minibosse, Ghast-Sound beim Blaze Slayer stummschaltbar
 
 **RNG Meter**
