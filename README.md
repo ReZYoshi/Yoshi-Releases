@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.19.20.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.19.20.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.20.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -132,16 +132,19 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 | `/yoshi profit reset` | Session-Profit zurücksetzen |
 | `/yoshi profit resettotal` | Total-Profit des aktuellen Slayers zurücksetzen |
 | `/yoshi testdrop [Item]` | Drop-Animation zur Vorschau abspielen |
+| `/yoshi report` | Bug-Report speichern: Yoshis Infos der letzten 10 Minuten in eine Datei (ohne Spieler-Chat), zum Verschicken an ReZ_Yoshi |
 
 Das Menü gibt es auch über **Mod Menu → Yoshi → Zahnrad**.
 
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.19.20.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.19.20.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.20.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
+
+Nach einem Bug am besten direkt `/yoshi report` eingeben: Yoshi speichert eine kleine Datei in `config/yoshi-reports` und öffnet den Ordner. Die Datei an ReZ_Yoshi schicken. Sie enthält nur Yoshis eigene Infos, deine Yoshi-Einstellungen und Boss-/Drop-Meldungen aus dem Chat, keinen Spieler-, Party- oder Gilden-Chat; Purse und Bits sind geschwärzt.
 
 Bugs und Wünsche gern als [Issue](https://github.com/ReZYoshi/Yoshi-Releases/issues).
 
