@@ -1,0 +1,159 @@
+# Yoshi
+
+Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
+
+## ⬇️ Download
+
+**[yoshi-2.19.11.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.19.11.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+
+> ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
+> funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
+> Bei einem Update die alte `yoshi-….jar` aus dem `mods`-Ordner entfernen, damit nur eine Version drin ist.
+
+## Features
+
+**Third Person**
+- Deine große Ego-Hand mit Item (inkl. Viewmodel-Mods wie SkySoft) auch in der Third-Person-Ansicht (F5, von hinten)
+- Item und Schwingen an der eigenen Spielfigur ausblenden
+- Fadenkreuz bleibt in F5 sichtbar
+- Skip Front View: F5 springt nach der Ansicht von hinten direkt zurück in die Ego-Perspektive
+
+**Slayer Overlay**
+- Zeigt, wie viele Kills du noch bis zum Boss-Spawn brauchst (exakt bei „x/y Kills“, gemessen bei Combat XP)
+- Fortschritt, Kills pro Minute bzw. XP pro Kill, „Boss spawned!“ mit Spawn-Zeit
+- Nur in den Gebieten sichtbar, in denen dein Slayer spawnt (abschaltbar)
+- Session-Stats: Bosse (+ pro Stunde), Quest-Zeit, Session-Zeit
+- Umschaltbar auf Total (alle Bosse und die gesamte Zeit pro Slayer-Stufe): Knöpfe im Inventar oder im Menü
+- Kleines Extra-Panel „13 kills to spawn“ für die Bildschirmmitte: zeigt „Boss spawning!“, sobald alle Kills erledigt sind, und verschwindet, wenn der Boss da ist
+
+**Slayer Alerts und Boss Highlight**
+- Große Warnung mit Sound, wenn dein Boss oder ein Miniboss spawnt, und ein Ping, wenn du deinen Boss cocoonst (im HUD-Editor verschiebbar)
+- Chat-Nachricht mit der Kill-Zeit (Spawn bis Kill, dazu die Zeit inklusive Spawnen)
+- Umrandung in frei wählbarer Farbe für deinen Boss und deine Minibosses (optional alle Minibosses)
+- Linie vom Fadenkreuz zu deinem Boss (ohne Boss zu deinem nächsten Miniboss), verschwindet, wenn du nah dran bist
+
+**Storage Overlay** (Visuals-Tab)
+- Ersetzt das `/storage`-Menü durch eine Übersicht aller Ender-Chest-Seiten und Backpacks als Karten mit ihrem Inhalt (gespeichert, sobald du eine Seite einmal geöffnet hast)
+- Suche (Klick ins Suchfeld oder Strg+F) über Namen und Lore, Treffer leuchten auf; Rarity-Farben, Tooltips, Füllstand pro Seite
+- Klick auf eine Karte öffnet die Seite; die Übersicht bleibt dabei offen, die offene Seite und dein Inventar sind direkt bedienbar, Klick auf eine andere Karte springt dorthin
+- Karten in einem festen Raster, Spalten pro Reihe per Button im Kopf (Auto, 2-6)
+- „Vanilla“ bleibt für alle Seiten aktiv, bis du oben rechts auf „Yoshi Overlay“ klickst
+- Hintergrund-Transparenz einstellbar (0 % = Welt klar sichtbar), Rarity-Farben wie beim Rarity Overlay, „Vanilla“ zeigt das normale Menü
+
+**Inventory HUD** (Visuals-Tab)
+- Dein Inventar (27 Slots) dauerhaft als Panel auf dem Bildschirm, aktualisiert sich live, verschiebbar und skalierbar im HUD-Editor
+- Hintergrund-Transparenz (0 % = nur die Items) und Rarity-Farben einstellbar
+- Animationen: verschobene Items fliegen in ihren neuen Slot (auch von/zur Hotbar), neue Items ploppen auf, gedroppte oder verbrauchte Items schrumpfen weg
+
+**Custom Hotkeys** (eigener Hotkeys-Tab)
+- Beliebig viele Hotkeys anlegen: Taste oder Maustaste (Mittelklick, Maus 4/5 ...) + Befehl (z. B. `/warp hub`) oder Chat-Text, einzeln an/aus, funktioniert nur im Spiel (nicht in Menüs/Chat)
+
+**Item Lock & Clean Inventory** (Item Lock: General-Tab, Clean Inventory: Visuals-Tab)
+- Gesperrte Items lassen sich auch nicht verkaufen (NPC-Shops; „Sell Inventory Now“ nur, wenn ein gesperrtes Bazaar-Material dabei ist; Shift+Klick verkauft trotzdem), salvagen, auktionieren oder traden
+- Item mit **V** (einstellbar) im Inventar sperren: gesperrte Items lassen sich nicht droppen, auch nach Kiste/Storage rein und raus (gemerkt über die SkyBlock-UUID), dezentes Schloss-Symbol im Slot, in der Hotbar und im Inventory HUD (nicht bei Vorschau-Items wie im Loadout-Menü)
+- Trank-Effekte (HUD und neben dem Inventar), den Rezeptbuch-Button und den Offhand-Slot ausblenden
+
+**Keep Cursor Position** (General-Tab)
+- Der Mauszeiger bleibt beim Wechsel zwischen Menüs (z. B. Backpack zu Backpack) an seiner Stelle, statt in die Mitte zu springen
+
+**Auto Sprint** (General-Tab)
+- Immer sprinten beim Laufen, optional mit eigener Umschalt-Taste
+
+**Compact Hearts & Hide Armor Bar** (Visuals-Tab)
+- Herzen in einer Reihe (10 Herzen), die sich prozentual zu deinem Leben leeren, statt vieler Reihen; Rüstungsleiste ausblendbar
+
+**Rarity Overlay** (Visuals-Tab)
+- Farbiger Hintergrund hinter Items in Inventaren und der Hotbar je nach Rarität (Common bis Divine/Special)
+- Stile: Glow, Gradient, Round, Square, Border; Deckkraft einstellbar
+
+**Held Item & Player Size** (Visuals-Tab)
+- Item in der Hand frei verschieben, drehen und skalieren (Ego-Sicht und die große Hand in F5)
+- „Edit Held Item“: Item live per Drag & Drop verschieben, drehen (Rechtsklick ziehen) und skalieren (Mausrad)
+- Swing-Animation schneller/langsamer, optional ohne Haste-Einfluss
+- Eigenes Spielermodell breiter/schmaler und größer/kleiner, nur für dich sichtbar
+
+**Boss Focus**
+- Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), optional auch andere Spieler. Slayer-Bosse (auch fremde und die Dämonen des Inferno Demonlord) bleiben immer sichtbar
+- Cocoon-Ping auch für Minibosse, Ghast-Sound beim Blaze Slayer stummschaltbar
+
+**RNG Meter**
+- Panel mit deinem ausgewählten RNG-Drop: Fortschritt in Prozent, XP und ungefähr wie viele Bosse noch fehlen
+- Einmal das RNG-Meter-Menü öffnen (oder einen Drop auswählen), danach liest es die XP nach jedem Boss aus dem Chat
+- Optional: großer Titel bei seltenen Drops (standardmäßig aus)
+
+**Item Value & Chest Value** (General-Tab, wie SkyHannis Estimated Item Value)
+- Beim Hovern über ein Item im Inventar: geschätzter Wert mit Aufschlüsselung (Basispreis, Recombobulator, Reforge-Stein, Hot Potato/Fuming, Sterne und Master Stars, Gemstones und freigeschaltete Slots, Enchantments einzeln, Scrolls, Skins, Runen ...)
+- In Backpacks, Ender-Chest-Seiten und Kisten: Gesamtwert des Inhalts und die wertvollsten Items
+- Beide Panels im HUD-Editor verschiebbar, Preise wahlweise Sell Offer oder Instant Sell
+
+**Slayer Profit Tracker** (wie bei SkyHanni)
+- Zählt Slayer-Drops (Inventar und Sacks), Mob-Kill-Coins, Spawn-Kosten und Bosse pro Slayer-Tier
+- Profit, Profit/h und Uptime; **Session** und dauerhaft gespeichertes **Total**
+- Preise live: Bazaar (Instant Sell oder Sell Offer), sonst Lowest BIN, sonst NPC
+- Im Inventar Knöpfe zum Umschalten (Session/Total, Instant Sell/Sell Offer)
+- `/yoshi profit reset` (Session), `/yoshi profit resettotal` (Total des aktuellen Slayers)
+
+**Ragnarock**
+- Countdown-Overlay ab dem Rechtsklick: Channel (3 s) → Buff mit Strength (10 s) → Cooldown (20 s)
+- Immer sichtbar, solange du die Ragnarock in der Hand hast: Ready / Casting / Active / Cancelled / Cooldown
+- Wegwechseln beim Channel zählt als Abbruch (Cooldown läuft weiter), Cooldown wird mit Hypixels Meldung abgeglichen
+- Kleiner Timer-Balken unter der Ragnarock in der Hotbar: grün für den Buff, grau für den Cooldown
+
+**Gummy Bear Timer**
+- Zeigt, wie lange „Smoldering Polarization“ (Re-heated Gummy Polar Bear) noch läuft, rot blinkend „Expired“ wenn abgelaufen
+- Startet automatisch beim Essen (+1 Stunde pro Bär), läuft nur auf SkyBlock weiter, bleibt über Neustarts gespeichert
+- Gleicht sich automatisch ab, wenn du `/effects` öffnest; sonst von Hand: `/yoshi gummy <Minuten>`
+- Mit „Only in slayer areas“ nur in den Blaze-Gebieten sichtbar
+
+**Clean Particles**
+- Blendet alle Partikel aus, nur die Spawn-Partikel von Bossen und Minibossen bleiben (lila Zauber-Wirbel, Witch, Enchant)
+
+**Pause bei Inaktivität**
+- Session-Zeit, Quest-Zeit und die Uptime vom Profit-Tracker pausieren, wenn du eine Weile nichts tötest (einstellbar, Standard 60 s); im Panel steht dann „Paused“
+
+**Less Fire**
+- Keine Flammen mehr an deiner eigenen Spielfigur und kein Feuer-Overlay auf dem Bildschirm, wenn du brennst
+- Feuerblöcke (z. B. die Fire Pits vom Blaze Slayer) werden als flacher roter Boden angezeigt (eingebautes Resourcepack, lädt beim Schließen des Menüs kurz neu)
+
+**Design**
+- Akzentfarbe per RGB-Regler oder Farbfeld, optional Regenbogen oder eigene Farbe pro Slayer
+- Hintergrundfarbe per RGB, Deckkraft bis komplett transparent, Rahmen ein-/ausblendbar
+
+**HUD-Editor**
+- Alle Panels mit der Maus verschieben, Mausrad = Größe, Rechtsklick = zurücksetzen
+
+## Befehle
+
+| Befehl | Was es macht |
+| --- | --- |
+| `/yoshi` | Einstellungsmenü öffnen |
+| `/yoshi gui` | HUD-Editor öffnen |
+| `/yoshi gummy <Minuten>` | Gummy-Bear-Timer von Hand setzen |
+| `/yoshi profit reset` | Session-Profit zurücksetzen |
+| `/yoshi profit resettotal` | Total-Profit des aktuellen Slayers zurücksetzen |
+| `/yoshi testdrop [Item]` | Drop-Animation zur Vorschau abspielen |
+
+Das Menü gibt es auch über **Mod Menu → Yoshi → Zahnrad**.
+
+## Installation
+
+1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
+2. **[yoshi-2.19.11.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.19.11.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
+
+## Fehler melden
+
+Bugs und Wünsche gern als [Issue](https://github.com/ReZYoshi/Yoshi-Releases/issues).
+
+## Hinweis
+
+Nur Anzeige-Funktionen auf dem Client, keine Automatisierung. Nutzung auf eigene Verantwortung, halte dich an die Hypixel-Regeln.
+
+## Credits
+
+Die Liste der Slayer-Drops für den Profit-Tracker stammt aus dem [SkyHanni-REPO](https://github.com/hannibal002/SkyHanni-REPO) (LGPL-2.1).
+Preise: Hypixel API und NEU Lowest BIN.
+
+## Lizenz
+
+MIT, siehe [LICENSE](LICENSE).
