@@ -4,11 +4,15 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.20.19.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.19.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.20.20.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.20.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
-> Bei einem Update die alte `yoshi-….jar` aus dem `mods`-Ordner entfernen, damit nur eine Version drin ist.
+> Bei einem Update von Hand die alte `yoshi-….jar` aus dem `mods`-Ordner entfernen, damit nur eine Version drin ist.
+
+**Updates ab 2.20.20:** Yoshi meldet neue Versionen im Chat und oben im Menü. Ein Klick auf **[Update]** lädt sie
+herunter, beim Schließen von Minecraft wird sie automatisch installiert (die alte Version landet in
+`config/yoshi-update/old`). Abschalten unter General → Check for Updates.
 
 ## Features
 
@@ -132,6 +136,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 | `/yoshi profit reset` | Session-Profit zurücksetzen |
 | `/yoshi profit resettotal` | Total-Profit des aktuellen Slayers zurücksetzen |
 | `/yoshi testdrop [Item]` | Drop-Animation zur Vorschau abspielen |
+| `/yoshi update` | Nach einer neuen Version suchen bzw. sie herunterladen (wird beim Schließen von Minecraft installiert) |
 | `/yoshi report` | Bug-Report speichern: Yoshis Infos der letzten 10 Minuten in eine Datei (ohne Spieler-Chat), zum Verschicken an ReZ_Yoshi |
 
 Das Menü gibt es auch über **Mod Menu → Yoshi → Zahnrad**.
@@ -139,7 +144,7 @@ Das Menü gibt es auch über **Mod Menu → Yoshi → Zahnrad**.
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.20.19.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.19.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.20.20.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.20.20.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
