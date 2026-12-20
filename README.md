@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.21.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.21.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -60,6 +60,11 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 **Keep Cursor Position** (Inventory)
 - Der Mauszeiger bleibt beim Wechsel zwischen Menüs (z. B. Backpack zu Backpack) an seiner Stelle, statt in die Mitte zu springen
 
+**Tab Completion** (Yoshi › General)
+- Tab nach `/warp`, `/call`, `/p`, `/msg`, `/visit`, `/f`, `/g` und mehr: Warp-Ziele, Abiphone-Kontakte (`maddox`, `slayer` ...), Freunde, Party und Spieler in der Lobby
+- Zuletzt benutzte Einträge stehen oben; neue Warps lernt Yoshi aus dem Fast-Travel-Menü und aus jedem `/warp`, das klappt
+- Freunde merkt sich Yoshi, sobald du einmal `/f list` aufrufst
+
 **Auto Sprint** (Yoshi › General)
 - Immer sprinten beim Laufen, optional mit eigener Umschalt-Taste
 
@@ -83,7 +88,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 **RNG Meter**
 - Panel mit deinem ausgewählten RNG-Drop: Fortschritt in Prozent, XP und ungefähr wie viele Bosse noch fehlen
 - Einmal das RNG-Meter-Menü öffnen (oder einen Drop auswählen), danach liest es die XP nach jedem Boss aus dem Chat
-- Optional: großer Titel bei seltenen Drops (standardmäßig aus)
+- Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft)
 
 **Item Value, Chest Value & Preise** (Inventory › Storage & Value, wie SkyHannis Estimated Item Value)
 - Beim Hovern über ein Item im Inventar: geschätzter Wert mit Aufschlüsselung (Basispreis, Recombobulator, Reforge-Stein, Hot Potato/Fuming, Sterne und Master Stars, Gemstones und freigeschaltete Slots, Enchantments einzeln, Scrolls, Skins, Runen ...)
@@ -91,7 +96,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 - Beide Panels im HUD-Editor verschiebbar, Preise wahlweise Sell Offer oder Instant Sell
 - Preise im Tooltip: bei Bazaar-Items Sell Order und Buy Order, bei AH-Items der Lowest BIN; mit **Shift** für den ganzen Stack
 - Minions werden mit ihren Craft-Kosten bewertet (alle Zutaten aller Stufen zum Bazaar-Preis)
-- **Minion Value** im Minion-Menü: Wert des Lagers; mit Budget/Enchanted Hopper auch der NPC-Verkaufswert (50/90 %) und die Coins im Hopper. Storage-Kisten neben dem Minion werden mitgerechnet, sobald du sie einmal geöffnet hast (wie bei SkyHanni)
+- **Minion Value** im Minion-Menü: Wert des Lagers; mit Budget/Enchanted Hopper auch die Coins im Hopper. Storage-Kisten neben dem Minion werden mitgerechnet, sobald du sie einmal geöffnet hast (wie bei SkyHanni)
 
 **Slayer Profit Tracker** (wie bei SkyHanni)
 - Zählt Slayer-Drops (Inventar, Sacks und Attribute Shards mit Basar-Preis), Mob-Kill-Coins, Spawn-Kosten und Bosse pro Slayer-Tier
@@ -110,7 +115,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 - Zeigt, wie lange „Smoldering Polarization“ (Re-heated Gummy Polar Bear) noch läuft, rot blinkend „Expired“ wenn abgelaufen
 - Startet automatisch beim Essen (+1 Stunde pro Bär), läuft nur auf SkyBlock weiter, bleibt über Neustarts gespeichert
 - Gleicht sich automatisch ab, wenn du `/effects` öffnest; sonst von Hand: `/yoshi gummy <Minuten>`
-- Mit „Only in slayer areas“ nur in den Blaze-Gebieten sichtbar
+- Mit „Only in slayer areas“ nur in den Slayer-Gebieten sichtbar (alle Slayer)
 
 **Clean Particles**
 - Blendet alle Partikel aus, nur die Spawn-Partikel von Bossen und Minibossen bleiben (lila Zauber-Wirbel, Witch, Enchant)
@@ -128,6 +133,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 
 **HUD-Editor**
 - Alle Panels mit der Maus verschieben, Mausrad = Größe, Rechtsklick = zurücksetzen
+- Im Menü oben links über den Button **Edit HUD** erreichbar (oder `/yoshi gui`)
 
 ## Befehle
 
@@ -136,6 +142,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 | `/yoshi` | Einstellungsmenü öffnen (oben rechts Suchfeld; einfach lostippen oder Strg+F) |
 | `/yoshi gui` | HUD-Editor öffnen |
 | `/yoshi gummy <Minuten>` | Gummy-Bear-Timer von Hand setzen |
+| `/yoshi slayers` | Profit, Coins pro Stunde, Bosse und Zeit pro Slayer (alle Stufen zusammen) im Chat |
 | `/yoshi profit reset` | Session-Profit zurücksetzen |
 | `/yoshi profit resettotal` | Total-Profit des aktuellen Slayers zurücksetzen |
 | `/yoshi testdrop [Item]` | Drop-Animation zur Vorschau abspielen |
@@ -147,7 +154,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.21.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.21.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
