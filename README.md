@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -52,7 +52,8 @@ die Prism-Instanz von selbst neu.
 
 **Craft Helper** (Inventory › Items)
 - Ziel setzen: in einem Menü (oder in der SkyBlock Item List) mit der Maus über ein Item und **K** drücken, oder `/yoshi craft <Item> [Anzahl]`; im Rezeptfenster der Item List per ⚒-Knopf
-- Liste mit dem Rezeptbaum (Werkbank und Forge) und wie viel du hast / brauchst; zählt Inventar, Storage und Sacks (jeden Sack einmal öffnen)
+- Liste mit dem Rezeptbaum (Werkbank und Forge) und wie viel du hast / brauchst; zählt Inventar, Storage und Sacks (jeden Sack einmal öffnen, danach folgen die Mengen den „[Sacks]“-Chatnachrichten)
+- Sind alle Zutaten da, öffnet der **Craft**-Button im Kopf das Hypixel-Rezept mit Supercraft (nimmt Items aus Inventar und Sacks)
 - Ansichten: Baum, nur die direkten Zutaten, oder nur die Grundmaterialien (Klick auf die Kopfzeile wechselt); Enchanted-Materialien werden nicht bis zum Rohstoff aufgelöst (einstellbar)
 - In Menüs: Mausrad scrollt, Klick auf eine Zeile kopiert die fehlende Menge und öffnet die Bazaar- oder AH-Suche; Meldung, sobald alles da ist
 - Kosten mit Insta Buy und Buy Order: Gesamtkosten, was du mit deinen Items noch zahlen musst, Verkaufspreis des fertigen Items und Profit
@@ -207,7 +208,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
