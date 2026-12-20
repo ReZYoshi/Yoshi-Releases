@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.3.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.3.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -153,6 +153,7 @@ die Prism-Instanz von selbst neu.
 - Immer sichtbar, solange du die Ragnarock in der Hand hast: Ready / Casting / Active / Cancelled / Cooldown
 - Wegwechseln beim Channel zählt als Abbruch (Cooldown läuft weiter), Cooldown wird mit Hypixels Meldung abgeglichen
 - Kleiner Timer-Balken unter der Ragnarock in der Hotbar: grün für den Buff, grau für den Cooldown
+- Optional ein großes Pop-up „RAGNAROCK ACTIVE“ mit der Stärke, die du bekommst, oder „RAGNAROCK CANCELLED“ mit dem Grund (in der Ragnarock-Karte anschalten)
 
 **Gummy Bear Timer**
 - Zeigt, wie lange „Smoldering Polarization“ (Re-heated Gummy Polar Bear) noch läuft, rot blinkend „Expired“ wenn abgelaufen
@@ -208,7 +209,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.3.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.3.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
