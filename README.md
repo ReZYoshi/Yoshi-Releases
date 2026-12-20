@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.21.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.21.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -36,7 +36,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 - Umrandung in frei wählbarer Farbe für deinen Boss und deine Minibosses (optional alle Minibosses)
 - Linie vom Fadenkreuz zu deinem Boss (ohne Boss zu deinem nächsten Miniboss), verschwindet, wenn du nah dran bist
 
-**Storage Overlay** (Visuals-Tab)
+**Storage Overlay** (Inventory › Storage & Value)
 - Ersetzt das `/storage`-Menü durch eine Übersicht aller Ender-Chest-Seiten und Backpacks als Karten mit ihrem Inhalt (gespeichert, sobald du eine Seite einmal geöffnet hast)
 - Suche (Klick ins Suchfeld oder Strg+F) über Namen und Lore, Treffer leuchten auf; Rarity-Farben, Tooltips, Füllstand pro Seite
 - Klick auf eine Karte öffnet die Seite; die Übersicht bleibt dabei offen, die offene Seite und dein Inventar sind direkt bedienbar, Klick auf eine andere Karte springt dorthin
@@ -44,33 +44,33 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 - „Vanilla“ bleibt für alle Seiten aktiv, bis du oben rechts auf „Yoshi Overlay“ klickst
 - Hintergrund-Transparenz einstellbar (0 % = Welt klar sichtbar), Rarity-Farben wie beim Rarity Overlay, „Vanilla“ zeigt das normale Menü
 
-**Inventory HUD** (Visuals-Tab)
+**Inventory HUD** (Inventory)
 - Dein Inventar (27 Slots) dauerhaft als Panel auf dem Bildschirm, aktualisiert sich live, verschiebbar und skalierbar im HUD-Editor
 - Hintergrund-Transparenz (0 % = nur die Items) und Rarity-Farben einstellbar
 - Animationen: verschobene Items fliegen in ihren neuen Slot (auch von/zur Hotbar), neue Items ploppen auf, gedroppte oder verbrauchte Items schrumpfen weg
 
-**Custom Hotkeys** (eigener Hotkeys-Tab)
+**Custom Hotkeys** (Yoshi › Hotkeys)
 - Beliebig viele Hotkeys anlegen: Taste oder Maustaste (Mittelklick, Maus 4/5 ...) + Befehl (z. B. `/warp hub`) oder Chat-Text, einzeln an/aus, funktioniert nur im Spiel (nicht in Menüs/Chat)
 
-**Item Lock & Clean Inventory** (Item Lock: General-Tab, Clean Inventory: Visuals-Tab)
+**Item Lock & Clean Inventory** (Inventory)
 - Gesperrte Items lassen sich auch nicht verkaufen (NPC-Shops; „Sell Inventory Now“ nur, wenn ein gesperrtes Bazaar-Material dabei ist; Shift+Klick verkauft trotzdem), salvagen, auktionieren oder traden
 - Item mit **V** (einstellbar) im Inventar sperren: gesperrte Items lassen sich nicht droppen, auch nach Kiste/Storage rein und raus (gemerkt über die SkyBlock-UUID), dezentes Schloss-Symbol im Slot, in der Hotbar und im Inventory HUD (nicht bei Vorschau-Items wie im Loadout-Menü)
 - Trank-Effekte (HUD und neben dem Inventar), den Rezeptbuch-Button und den Offhand-Slot ausblenden
 
-**Keep Cursor Position** (General-Tab)
+**Keep Cursor Position** (Inventory)
 - Der Mauszeiger bleibt beim Wechsel zwischen Menüs (z. B. Backpack zu Backpack) an seiner Stelle, statt in die Mitte zu springen
 
-**Auto Sprint** (General-Tab)
+**Auto Sprint** (Yoshi › General)
 - Immer sprinten beim Laufen, optional mit eigener Umschalt-Taste
 
-**Compact Hearts & Hide Armor Bar** (Visuals-Tab)
+**Compact Hearts & Hide Armor Bar** (Visuals › HUD)
 - Herzen in einer Reihe (10 Herzen), die sich prozentual zu deinem Leben leeren, statt vieler Reihen; Rüstungsleiste ausblendbar
 
-**Rarity Overlay** (Visuals-Tab)
+**Rarity Overlay** (Inventory)
 - Farbiger Hintergrund hinter Items in Inventaren und der Hotbar je nach Rarität (Common bis Divine/Special)
 - Stile: Glow, Gradient, Round, Square, Border; Deckkraft einstellbar
 
-**Held Item & Player Size** (Visuals-Tab)
+**Held Item & Player Size** (Visuals › Player & Camera)
 - Item in der Hand frei verschieben, drehen und skalieren (Ego-Sicht und die große Hand in F5)
 - „Edit Held Item“: Item live per Drag & Drop verschieben, drehen (Rechtsklick ziehen) und skalieren (Mausrad)
 - Swing-Animation schneller/langsamer, optional ohne Haste-Einfluss
@@ -85,10 +85,13 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 - Einmal das RNG-Meter-Menü öffnen (oder einen Drop auswählen), danach liest es die XP nach jedem Boss aus dem Chat
 - Optional: großer Titel bei seltenen Drops (standardmäßig aus)
 
-**Item Value & Chest Value** (General-Tab, wie SkyHannis Estimated Item Value)
+**Item Value, Chest Value & Preise** (Inventory › Storage & Value, wie SkyHannis Estimated Item Value)
 - Beim Hovern über ein Item im Inventar: geschätzter Wert mit Aufschlüsselung (Basispreis, Recombobulator, Reforge-Stein, Hot Potato/Fuming, Sterne und Master Stars, Gemstones und freigeschaltete Slots, Enchantments einzeln, Scrolls, Skins, Runen ...)
 - In Backpacks, Ender-Chest-Seiten und Kisten: Gesamtwert des Inhalts und die wertvollsten Items
 - Beide Panels im HUD-Editor verschiebbar, Preise wahlweise Sell Offer oder Instant Sell
+- Preise im Tooltip: bei Bazaar-Items Sell Order und Buy Order, bei AH-Items der Lowest BIN; mit **Shift** für den ganzen Stack
+- Minions werden mit ihren Craft-Kosten bewertet (alle Zutaten aller Stufen zum Bazaar-Preis)
+- **Minion Value** im Minion-Menü: Wert des Lagers; mit Budget/Enchanted Hopper auch der NPC-Verkaufswert (50/90 %) und die Coins im Hopper. Storage-Kisten neben dem Minion werden mitgerechnet, sobald du sie einmal geöffnet hast (wie bei SkyHanni)
 
 **Slayer Profit Tracker** (wie bei SkyHanni)
 - Zählt Slayer-Drops (Inventar, Sacks und Attribute Shards mit Basar-Preis), Mob-Kill-Coins, Spawn-Kosten und Bosse pro Slayer-Tier
@@ -144,7 +147,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.21.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.21.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
