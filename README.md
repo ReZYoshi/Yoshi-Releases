@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.25.18.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.18.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -78,6 +78,7 @@ die Prism-Instanz von selbst neu.
 - Trank-Effekte (HUD und neben dem Inventar), den Rezeptbuch-Button und den Offhand-Slot ausblenden
 - **Equipment im Inventar**: Necklace, Cloak, Belt und Gloves als Spalte links vom Crafting-Feld (statt des Offhand-Slots), mit Rarity und Tooltip; Klick öffnet `/equipment`. Wird aus `/equipment`, Equipment Sets und dem Loadouts-Menü gelesen und folgt Loadout-Wechseln sofort (einmal `/eq` öffnen, damit Yoshi dein Equipment kennt)
 - Schloss-Symbol bleibt auch bei Rüstung mit Reactive-Skin stehen
+- **Slot Binding**: einen Inventar-Slot an einen Hotbar-Slot binden (über dem Slot **B** halten, zum anderen Slot ziehen, loslassen); Shift+Linksklick auf einen der beiden tauscht die Items. B kurz drücken löst die Bindung
 
 **Keep Cursor Position** (Inventory)
 - Der Mauszeiger bleibt beim Wechsel zwischen Menüs (z. B. Backpack zu Backpack) an seiner Stelle, statt in die Mitte zu springen
@@ -206,7 +207,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.25.18.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.18.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
