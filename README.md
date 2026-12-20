@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.22.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.22.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.24.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.24.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -13,6 +13,8 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 **Updates ab 2.20.20:** Yoshi meldet neue Versionen im Chat und oben im Menü. Ein Klick auf **[Update]** lädt sie
 herunter, beim Schließen von Minecraft wird sie automatisch installiert (die alte Version landet in
 `config/yoshi-update/old`). Abschalten unter General → Check for Updates.
+Ab 2.24.0 kommt beim Start ein Fenster: **Update & Restart** lädt die neue Version, schließt das Spiel und startet
+die Prism-Instanz von selbst neu.
 
 ## Features
 
@@ -43,6 +45,12 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 - Karten in einem festen Raster, Spalten pro Reihe per Button im Kopf (Auto, 2-6)
 - „Vanilla“ bleibt für alle Seiten aktiv, bis du oben rechts auf „Yoshi Overlay“ klickst
 - Hintergrund-Transparenz einstellbar (0 % = Welt klar sichtbar), Rarity-Farben wie beim Rarity Overlay, „Vanilla“ zeigt das normale Menü
+
+**Craft Helper** (Inventory › Items)
+- Ziel setzen: in einem Menü (oder in der SkyBlock Item List) mit der Maus über ein Item und **K** drücken, oder `/yoshi craft <Item> [Anzahl]`; im Rezeptfenster der Item List per ⚒-Knopf
+- Liste mit dem Rezeptbaum (Werkbank und Forge) und wie viel du hast / brauchst; zählt Inventar, Storage und Sacks (jeden Sack einmal öffnen)
+- Ansichten: Baum, nur die direkten Zutaten, oder nur die Grundmaterialien (Klick auf die Kopfzeile wechselt); Enchanted-Materialien werden nicht bis zum Rohstoff aufgelöst (einstellbar)
+- In Menüs: Mausrad scrollt, Klick auf eine Zeile kopiert die fehlende Menge und öffnet die Bazaar- oder AH-Suche; Meldung, sobald alles da ist
 
 **Search Overlay** (Inventory › Menus)
 - Ersetzt das Such-Schild im Bazaar, Auktionshaus und Museum durch ein Suchfenster
@@ -170,6 +178,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 | `/yoshi profit reset` | Session-Profit zurücksetzen |
 | `/yoshi profit resettotal` | Total-Profit des aktuellen Slayers zurücksetzen |
 | `/yoshi testdrop [Item]` | Drop-Animation zur Vorschau abspielen |
+| `/yoshi craft <Item> [Anzahl]` | Ziel des Craft Helpers setzen (`/yoshi craft clear` entfernt es) |
 | `/yoshi update` | Nach einer neuen Version suchen bzw. sie herunterladen (wird beim Schließen von Minecraft installiert) |
 | `/yoshi report` | Bug-Report speichern: Yoshis Infos der letzten 10 Minuten in eine Datei (ohne Spieler-Chat), zum Verschicken an ReZ_Yoshi |
 
@@ -178,7 +187,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.22.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.22.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.24.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.24.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
