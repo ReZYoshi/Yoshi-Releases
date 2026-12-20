@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.21.3.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.3.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.21.4.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.4.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -71,8 +71,15 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 **Compact Hearts & Hide Armor Bar** (Visuals › HUD)
 - Herzen in einer Reihe (10 Herzen), die sich prozentual zu deinem Leben leeren, statt vieler Reihen; Rüstungsleiste ausblendbar
 
+**Custom Scoreboard** (Visuals › HUD, standardmäßig aus, wie SkyHannis Custom Scoreboard)
+- Ersetzt die Sidebar durch ein Yoshi-Panel; im HUD-Editor verschiebbar, mit Live-Vorschau im Menü
+- Zeilen einzeln an/aus und per Drag & Drop sortieren, Leerzeilen hinzufügen und entfernen
+- Purse, Bits, Bank & Co. auf Wunsch nebeneinander (bis 3 pro Zeile) und mit Kurzzahlen (373.0M), Stats mit 0 ausgeblendet
+- Extras: Booster Cookie (kurz, z. B. 6d 23h), Accessory Power, ausgewählte Power, Tuning, Lobby-Spieler (z. B. 10/12), Mayor und Minister mit Perks, Party
+- Eigener Titel und Footer mit &-Farbcodes
+
 **Rarity Overlay** (Inventory)
-- Farbiger Hintergrund hinter Items in Inventaren und der Hotbar je nach Rarität (Common bis Divine/Special)
+- Farbiger Hintergrund hinter Items in Inventaren und der Hotbar je nach Rarität (Common bis Divine/Special), auch für Pets im Pets-Menü
 - Stile: Glow, Gradient, Round, Square, Border; Deckkraft einstellbar
 
 **Held Item & Player Size** (Visuals › Player & Camera)
@@ -88,7 +95,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 **RNG Meter**
 - Panel mit deinem ausgewählten RNG-Drop: Fortschritt in Prozent, XP und ungefähr wie viele Bosse noch fehlen
 - Einmal das RNG-Meter-Menü öffnen (oder einen Drop auswählen), danach liest es die XP nach jedem Boss aus dem Chat
-- Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft)
+- Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft); kennt die Preise aller Slayer-Drops (Runen, Bücher, Dyes, Pets ...)
 
 **Item Value, Chest Value & Preise** (Inventory › Storage & Value, wie SkyHannis Estimated Item Value)
 - Beim Hovern über ein Item im Inventar: geschätzter Wert mit Aufschlüsselung (Basispreis, Recombobulator, Reforge-Stein, Hot Potato/Fuming, Sterne und Master Stars, Gemstones und freigeschaltete Slots, Enchantments einzeln, Scrolls, Skins, Runen ...)
@@ -154,7 +161,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.21.3.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.3.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.21.4.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.4.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
