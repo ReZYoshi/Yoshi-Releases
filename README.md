@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.13.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.13.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.16.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.16.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -34,7 +34,7 @@ die Prism-Instanz von selbst neu.
 
 **Slayer Alerts und Boss Highlight**
 - Große Warnung mit Sound, wenn dein Boss oder ein Miniboss spawnt, und ein Ping, wenn du deinen Boss cocoonst (im HUD-Editor verschiebbar)
-- Chat-Nachricht mit der Kill-Zeit (Spawn bis Kill, dazu die Zeit inklusive Spawnen)
+- Chat-Nachricht mit der Kill-Zeit (Spawn bis Kill, dazu die Zeit inklusive Spawnen), auch wenn du den Boss cocoonst (mit „(cocooned)“)
 - Umrandung in frei wählbarer Farbe für deinen Boss und deine Minibosses (optional alle Minibosses)
 - Linie vom Fadenkreuz zu deinem Boss (ohne Boss zu deinem nächsten Miniboss), verschwindet, wenn du nah dran bist
 
@@ -123,7 +123,7 @@ die Prism-Instanz von selbst neu.
 - Nukekubi-Schädel werden golden markiert, optional mit Linie
 
 **Boss Focus**
-- Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst; beim Sven Packmaster T4 gehen Linie und Markierung in der Welpen-Phase auf die Welpen, solange der Boss geschützt ist (bei 100 % wird er durchsichtig)
+- Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar, nur der Teil, der gerade IMMUNE ist, wird mit durchsichtig; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst; beim Sven Packmaster T4 gehen Linie und Markierung in der Welpen-Phase auf die Welpen, solange der Boss geschützt ist (bei 100 % wird er durchsichtig)
 - Namensschilder der durchsichtigen Mobs und Spieler werden mit durchsichtig
 - Cocoon-Ping auch für Minibosse, Ghast-Sound beim Blaze Slayer stummschaltbar
 - Cocoon-Countdown über jedem Cocoon mit dem Namen des Mobs darüber; optional als eigenes HUD-Panel mit Restzeit (im HUD-Editor verschiebbar)
@@ -131,8 +131,8 @@ die Prism-Instanz von selbst neu.
 **RNG Meter**
 - Panel mit deinem ausgewählten RNG-Drop: Fortschritt in Prozent, XP und ungefähr wie viele Bosse noch fehlen
 - Einmal das RNG-Meter-Menü öffnen (oder einen Drop auswählen), danach liest es die XP nach jedem Boss aus dem Chat
-- Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft); kennt die Preise aller Slayer-Drops (Runen, Bücher, Dyes, Pets ...) und zeigt den Wert im Titel; Drops ohne bekannten Preis (z. B. Tränke) bekommen keinen Titel
-- Drop-Animation (wie Skyblocker) bei jedem Drop ab 10M (einstellbar, 0 = Skyblockers Item-Liste): statt des Titels stehen Stufe, Item und Preis an der Position der Alert-Titel
+- Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft); kennt die Preise aller Slayer-Drops (Runen, Bücher, Dyes, Pets ...) und zeigt den Wert im Titel; der Titel ploppt mit Glanz-Effekt rein (Regenbogen bei RNGesus), mit Item-Icon in Seltenheitsfarbe, hochzählendem Preis und Magic Find; Drops ohne bekannten Preis (z. B. Tränke) bekommen keinen Titel
+- Drop-Animation (wie Skyblocker) bei jedem Drop ab 10M (einstellbar, 0 = Skyblockers Item-Liste): dazu derselbe Drop-Titel mit Item und Preis an der Position der Alert-Titel
 
 **Item Value, Chest Value & Preise** (Inventory › Storage & Value, wie SkyHannis Estimated Item Value)
 - Beim Hovern über ein Item im Inventar: geschätzter Wert mit Aufschlüsselung (Basispreis, Recombobulator, Reforge-Stein, Hot Potato/Fuming, Sterne und Master Stars, Gemstones und freigeschaltete Slots, Enchantments einzeln, Scrolls, Skins, Runen ...)
@@ -210,7 +210,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.13.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.13.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.16.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.16.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
