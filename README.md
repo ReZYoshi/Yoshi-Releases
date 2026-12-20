@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.4.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.4.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.7.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.7.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -124,6 +124,7 @@ die Prism-Instanz von selbst neu.
 
 **Boss Focus**
 - Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst; beim Sven Packmaster T4 gehen Linie und Markierung in der Welpen-Phase auf die Welpen, solange der Boss geschützt ist (bei 100 % wird er durchsichtig)
+- Namensschilder der durchsichtigen Mobs und Spieler werden mit durchsichtig
 - Cocoon-Ping auch für Minibosse, Ghast-Sound beim Blaze Slayer stummschaltbar
 - Cocoon-Countdown über jedem Cocoon mit dem Namen des Mobs darüber; optional als eigenes HUD-Panel mit Restzeit (im HUD-Editor verschiebbar)
 
@@ -131,7 +132,7 @@ die Prism-Instanz von selbst neu.
 - Panel mit deinem ausgewählten RNG-Drop: Fortschritt in Prozent, XP und ungefähr wie viele Bosse noch fehlen
 - Einmal das RNG-Meter-Menü öffnen (oder einen Drop auswählen), danach liest es die XP nach jedem Boss aus dem Chat
 - Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft); kennt die Preise aller Slayer-Drops (Runen, Bücher, Dyes, Pets ...) und zeigt den Wert im Titel
-- Drop-Animation (wie Skyblocker) bei großen Drops wie High Class Archfiend Dice oder Judgement Core: statt des Titels stehen Stufe, Item und Preis unter dem Item
+- Drop-Animation (wie Skyblocker) bei jedem Drop ab 10M (einstellbar, 0 = Skyblockers Item-Liste): statt des Titels stehen Stufe, Item und Preis an der Position der Alert-Titel
 
 **Item Value, Chest Value & Preise** (Inventory › Storage & Value, wie SkyHannis Estimated Item Value)
 - Beim Hovern über ein Item im Inventar: geschätzter Wert mit Aufschlüsselung (Basispreis, Recombobulator, Reforge-Stein, Hot Potato/Fuming, Sterne und Master Stars, Gemstones und freigeschaltete Slots, Enchantments einzeln, Scrolls, Skins, Runen ...)
@@ -167,7 +168,7 @@ die Prism-Instanz von selbst neu.
 - Flares haben keinen Timer im Namen: ihre Zeit zählt ab dem Moment, in dem du sie siehst
 
 **Clean Particles**
-- Blendet alle Partikel aus, nur die Spawn-Partikel von Bossen und Minibossen bleiben (lila Zauber-Wirbel, Witch, Enchant)
+- Blendet alle Partikel aus, nur der lila Wirbel kurz bevor dein Slayer-Boss spawnt bleibt (als Vorwarnung)
 
 **Etherwarp Overlay** (Visuals › World)
 - Box auf dem Block, zu dem dich Etherwarp bringt: beim Schleichen mit AOTE/AOTV mit Etherwarp Merger oder mit der Etherwarp Conduit
@@ -209,7 +210,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.4.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.4.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.7.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.7.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
