@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.21.4.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.4.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.21.5.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.5.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -81,6 +81,11 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 **Rarity Overlay** (Inventory)
 - Farbiger Hintergrund hinter Items in Inventaren und der Hotbar je nach Rarität (Common bis Divine/Special), auch für Pets im Pets-Menü
 - Stile: Glow, Gradient, Round, Square, Border; Deckkraft einstellbar
+
+**Zoom** (Visuals › Player & Camera, wie Zoomify)
+- Zoom-Taste halten (oder umschalten): sanftes Reinzoomen, Stärke einstellbar (Standard 4x), mit dem Mausrad weiter bis 50x
+- Die Taste stellst du in den normalen Minecraft-Einstellungen ein: Options › Controls › Key Binds › Yoshi (Standard C)
+- Maus wird beim Zoomen passend langsamer (einstellbar), Smoothness einstellbar
 
 **Held Item & Player Size** (Visuals › Player & Camera)
 - Item in der Hand frei verschieben, drehen und skalieren (Ego-Sicht und die große Hand in F5)
@@ -161,7 +166,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.21.4.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.4.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.21.5.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.5.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
