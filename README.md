@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.24.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.24.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.25.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -40,11 +40,15 @@ die Prism-Instanz von selbst neu.
 
 **Storage Overlay** (Inventory › Storage & Value)
 - Ersetzt das `/storage`-Menü durch eine Übersicht aller Ender-Chest-Seiten und Backpacks als Karten mit ihrem Inhalt (gespeichert, sobald du eine Seite einmal geöffnet hast)
-- Suche (Klick ins Suchfeld oder Strg+F) über Namen und Lore, Treffer leuchten auf; Rarity-Farben, Tooltips, Füllstand pro Seite
+- Suche (Klick ins Suchfeld oder Strg+F) über Namen und Lore, Treffer leuchten auf, Strg+A markiert alles, beim Wiederkommen ist sie leer; Rarity-Farben, Tooltips, Füllstand pro Seite
 - Klick auf eine Karte öffnet die Seite; die Übersicht bleibt dabei offen, die offene Seite und dein Inventar sind direkt bedienbar, Klick auf eine andere Karte springt dorthin
 - Karten in einem festen Raster, Spalten pro Reihe per Button im Kopf (Auto, 2-6)
 - „Vanilla“ bleibt für alle Seiten aktiv, bis du oben rechts auf „Yoshi Overlay“ klickst
 - Hintergrund-Transparenz einstellbar (0 % = Welt klar sichtbar), Rarity-Farben wie beim Rarity Overlay, „Vanilla“ zeigt das normale Menü
+
+**Enchant Colors** (Inventory › Items)
+- Enchants im Tooltip eingefärbt wie bei SkyHanni: Max-Level in Regenbogenfarben, hohe Level gold, normale blau, niedrige grau, Ultimates lila
+- Die Max-Level werden beim Start aktuell aus SkyHanni-REPO geladen, neue Enchants bleiben blau
 
 **Craft Helper** (Inventory › Items)
 - Ziel setzen: in einem Menü (oder in der SkyBlock Item List) mit der Maus über ein Item und **K** drücken, oder `/yoshi craft <Item> [Anzahl]`; im Rezeptfenster der Item List per ⚒-Knopf
@@ -187,7 +191,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.24.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.24.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.25.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
