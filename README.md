@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.25.6.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.6.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.25.7.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.7.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -164,6 +164,11 @@ die Prism-Instanz von selbst neu.
 **Clean Particles**
 - Blendet alle Partikel aus, nur die Spawn-Partikel von Bossen und Minibossen bleiben (lila Zauber-Wirbel, Witch, Enchant)
 
+**Etherwarp Overlay** (Visuals › World)
+- Box auf dem Block, zu dem dich Etherwarp bringt: beim Schleichen mit AOTE/AOTV mit Etherwarp Merger oder mit der Etherwarp Conduit
+- Reichweite 57 Blöcke + Tuned Transmission; rot, wenn über dem Ziel kein Platz ist
+- Farbe, ganzer Block und „durch Wände sichtbar“ einstellbar
+
 **Pause bei Inaktivität**
 - Session-Zeit, Quest-Zeit und die Uptime vom Profit-Tracker pausieren, wenn du eine Weile nichts tötest (einstellbar, Standard 60 s); im Panel steht dann „Paused“
 
@@ -199,7 +204,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.25.6.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.6.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.25.7.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.7.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
