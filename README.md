@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.25.3.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.3.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.25.6.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.6.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -55,6 +55,9 @@ die Prism-Instanz von selbst neu.
 - Liste mit dem Rezeptbaum (Werkbank und Forge) und wie viel du hast / brauchst; zählt Inventar, Storage und Sacks (jeden Sack einmal öffnen)
 - Ansichten: Baum, nur die direkten Zutaten, oder nur die Grundmaterialien (Klick auf die Kopfzeile wechselt); Enchanted-Materialien werden nicht bis zum Rohstoff aufgelöst (einstellbar)
 - In Menüs: Mausrad scrollt, Klick auf eine Zeile kopiert die fehlende Menge und öffnet die Bazaar- oder AH-Suche; Meldung, sobald alles da ist
+- Kosten mit Insta Buy und Buy Order: Gesamtkosten, was du mit deinen Items noch zahlen musst, Verkaufspreis des fertigen Items und Profit
+- Zutaten, die billiger zu kaufen als zu craften sind, werden gekauft statt aufgelöst
+- In Menüs an der Titelzeile verschiebbar, Strg+Mausrad ändert die Größe, × schließt ihn
 
 **Search Overlay** (Inventory › Menus)
 - Ersetzt das Such-Schild im Bazaar, Auktionshaus und Museum durch ein Suchfenster
@@ -153,6 +156,11 @@ die Prism-Instanz von selbst neu.
 - Gleicht sich automatisch ab, wenn du `/effects` öffnest; sonst von Hand: `/yoshi gummy <Minuten>`
 - Mit „Only in slayer areas“ nur in den Slayer-Gebieten sichtbar (alle Slayer)
 
+**Deployables**
+- Zeigt, welche Deployables dich gerade buffen und wie lange noch: Power Orbs, Flares, Lanterns, Will-o'-wisp, Umberella, Black Hole
+- Zählt auch die von anderen Spielern, solange du in Reichweite bist; pro Art nur das stärkste (z. B. SOS statt Alert Flare)
+- Flares haben keinen Timer im Namen: ihre Zeit zählt ab dem Moment, in dem du sie siehst
+
 **Clean Particles**
 - Blendet alle Partikel aus, nur die Spawn-Partikel von Bossen und Minibossen bleiben (lila Zauber-Wirbel, Witch, Enchant)
 
@@ -191,7 +199,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.25.3.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.3.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.25.6.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.25.6.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
