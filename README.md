@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.21.5.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.5.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.21.6.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.6.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -75,6 +75,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 - Ersetzt die Sidebar durch ein Yoshi-Panel; im HUD-Editor verschiebbar, mit Live-Vorschau im Menü
 - Zeilen einzeln an/aus und per Drag & Drop sortieren, Leerzeilen hinzufügen und entfernen
 - Purse, Bits, Bank & Co. auf Wunsch nebeneinander (bis 3 pro Zeile) und mit Kurzzahlen (373.0M), Stats mit 0 ausgeblendet
+- Bank aktualisiert sich sofort beim Ein- und Auszahlen
 - Extras: Booster Cookie (kurz, z. B. 6d 23h), Accessory Power, ausgewählte Power, Tuning, Lobby-Spieler (z. B. 10/12), Mayor und Minister mit Perks, Party
 - Eigener Titel und Footer mit &-Farbcodes
 
@@ -84,7 +85,7 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 
 **Zoom** (Visuals › Player & Camera, wie Zoomify)
 - Zoom-Taste halten (oder umschalten): sanftes Reinzoomen, Stärke einstellbar (Standard 4x), mit dem Mausrad weiter bis 50x
-- Die Taste stellst du in den normalen Minecraft-Einstellungen ein: Options › Controls › Key Binds › Yoshi (Standard C)
+- Die Taste stellst du im Yoshi-Menü oder in den normalen Minecraft-Einstellungen ein: Options › Controls › Key Binds › Yoshi (Standard C)
 - Maus wird beim Zoomen passend langsamer (einstellbar), Smoothness einstellbar
 
 **Held Item & Player Size** (Visuals › Player & Camera)
@@ -92,6 +93,10 @@ herunter, beim Schließen von Minecraft wird sie automatisch installiert (die al
 - „Edit Held Item“: Item live per Drag & Drop verschieben (folgt genau der Maus), drehen (Rechtsklick ziehen), nach vorne/hinten (Mittelklick oder Shift+Linksklick) und skalieren (Mausrad); mit Undo/Redo (Strg+Z / Strg+Y), Revert und Reset
 - Swing-Animation schneller/langsamer, optional ohne Haste-Einfluss
 - Eigenes Spielermodell breiter/schmaler und größer/kleiner, nur für dich sichtbar
+
+**Voidgloom Helper** (Enderman Slayer, wie bei SkyHanni)
+- Beacon (Yang Glyph): der Boss mit Beacon in der Hand wird umrandet, fliegende Beacons markiert, gelandete Beacons bekommen eine Box, einen 5-Sekunden-Countdown bis zur Explosion, eine Linie und einen „BEACON“-Alarm
+- Nukekubi-Schädel werden golden markiert, optional mit Linie
 
 **Boss Focus**
 - Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst; beim Sven Packmaster T4 gehen Linie und Markierung in der Welpen-Phase auf die Welpen, solange der Boss geschützt ist (bei 100 % wird er durchsichtig)
@@ -166,7 +171,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.21.5.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.5.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.21.6.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.21.6.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
