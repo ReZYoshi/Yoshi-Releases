@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.39.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.39.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.40.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.40.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -29,6 +29,7 @@ die Prism-Instanz von selbst neu.
 - Fortschritt, Kills pro Minute bzw. XP pro Kill, „Boss spawned!“ mit Spawn-Zeit
 - Nur in den Gebieten sichtbar, in denen dein Slayer spawnt (abschaltbar)
 - Session-Stats: Bosse (+ pro Stunde), Quest-Zeit, Session-Zeit
+- Slayer-Level: XP bis zum nächsten Level, wie viele Bosse noch fehlen und ein Fortschrittsbalken (nach dem ersten Boss, pro Profil; lernt, wie viel XP ein Boss mit deinen Boni gibt)
 - Umschaltbar auf Total (alle Bosse und die gesamte Zeit pro Slayer-Stufe): Knöpfe im Inventar oder im Menü
 - Kleines Extra-Panel „13 kills to spawn“ für die Bildschirmmitte: zeigt „Boss spawning!“, sobald alle Kills erledigt sind, und verschwindet, wenn der Boss da ist
 
@@ -230,7 +231,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.39.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.39.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.40.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.40.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
