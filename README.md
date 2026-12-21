@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.27.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.27.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.38.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.38.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -99,6 +99,16 @@ die Prism-Instanz von selbst neu.
 - Booster Cookie: aus Tab-Liste, SkyBlock-Menü und Chat (+4 Tage pro Cookie), läuft in Echtzeit weiter
 - Century Cake: 48 Stunden pro Stat ab dem Essen, auch wenn das Spiel zu ist; zeigt den nächsten, der ausläuft, und wie viele aktiv sind
 - Pop-up, wenn einer ausläuft, und beim Einloggen für alles, was inzwischen abgelaufen ist
+- Getrennt pro SkyBlock-Profil: beim Profilwechsel siehst du die Timer des jeweiligen Profils
+
+**Experimentation Table** (Inventory › Menus)
+- Chronomatron: die nächste Farbe grün markiert (optional die übernächste blau)
+- Ultrasequencer: die Zahlen bleiben sichtbar, der nächste Klick grün, der übernächste blau
+- Prevent misclicks: falsche Klicks werden blockiert (Bass-Ton)
+- Superpairs: aufgedeckte Karten merken sich ihr Item (mit Buch-Level), bekannte Paare grün, Power-ups lila, gefundene Paare abgedunkelt mit ✔; Hover zeigt den Wert und eine Linie zum Partner
+- Optional: in Superpairs andere verdeckte Karten blockieren, wenn der Partner der ersten Karte bekannt ist (Shift+Klick geht immer)
+- Panel „Superpairs Run“: die in diesem Spiel gefundenen Paare nach Preis
+- Profit-Tracker „Experiments“: alle geclaimten Belohnungen, Enchanting XP, Bonus Charges (Bits), minus die XP-Bottles aus „Bottles of Enchanting“; Session und Total
 
 **Compact Hearts & Hide Armor Bar** (Visuals › HUD)
 - Herzen in einer Reihe (10 Herzen), die sich prozentual zu deinem Leben leeren, statt vieler Reihen; Rüstungsleiste ausblendbar
@@ -209,6 +219,7 @@ die Prism-Instanz von selbst neu.
 | `/yoshi profit reset` | Session-Profit zurücksetzen |
 | `/yoshi profit resettotal` | Total-Profit des aktuellen Slayers zurücksetzen |
 | `/yoshi testdrop [Item]` | Drop-Animation zur Vorschau abspielen |
+| `/yoshi experiments reset` | Profit-Tracker der Experimentation Table zurücksetzen |
 | `/yoshi craft <Item> [Anzahl]` | Ziel des Craft Helpers setzen (`/yoshi craft clear` entfernt es) |
 | `/yoshi update` | Sucht nach der neuesten Version und lädt sie direkt herunter (wird beim Schließen von Minecraft installiert) |
 | `/yoshi report` | Bug-Report speichern: Yoshis Infos der letzten 10 Minuten in eine Datei (ohne Spieler-Chat), zum Verschicken an ReZ_Yoshi |
@@ -218,7 +229,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.27.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.27.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.38.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.38.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
