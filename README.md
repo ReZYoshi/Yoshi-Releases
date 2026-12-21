@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.18.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.18.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.27.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.27.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -91,6 +91,14 @@ die Prism-Instanz von selbst neu.
 
 **Auto Sprint** (Yoshi › General)
 - Immer sprinten beim Laufen, optional mit eigener Umschalt-Taste
+
+**Buff Timers** (Visuals › HUD)
+- Ein kleines Panel mit Icons: wie lange dein Booster Cookie, deine God Potion und deine Century Cakes noch laufen
+- Jeder der drei einzeln an/aus (alle aus = nichts zu sehen), Überschrift und Rahmen abschaltbar
+- God Potion: liest die Zeit aus Chat, Tab-Liste und `/effects` (dort auf die Sekunde genau), rechnet Verlängerungen mit ein und hält an, wenn Hypixel den Timer pausiert
+- Booster Cookie: aus Tab-Liste, SkyBlock-Menü und Chat (+4 Tage pro Cookie), läuft in Echtzeit weiter
+- Century Cake: 48 Stunden pro Stat ab dem Essen, auch wenn das Spiel zu ist; zeigt den nächsten, der ausläuft, und wie viele aktiv sind
+- Pop-up, wenn einer ausläuft, und beim Einloggen für alles, was inzwischen abgelaufen ist
 
 **Compact Hearts & Hide Armor Bar** (Visuals › HUD)
 - Herzen in einer Reihe (10 Herzen), die sich prozentual zu deinem Leben leeren, statt vieler Reihen; Rüstungsleiste ausblendbar
@@ -210,7 +218,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.18.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.18.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.27.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.27.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
