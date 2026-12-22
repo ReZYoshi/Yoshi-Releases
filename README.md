@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.54.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.54.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.56.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.56.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -90,6 +90,9 @@ die Prism-Instanz von selbst neu.
 - Zuletzt benutzte Einträge stehen oben; neue Warps lernt Yoshi aus dem Fast-Travel-Menü und aus jedem `/warp`, das klappt
 - Freunde merkt sich Yoshi, sobald du einmal `/f list` aufrufst
 
+**Copy Chat Messages** (Yoshi › General)
+- Rechtsklick auf eine Nachricht im offenen Chat kopiert sie, mit Strg nur die Zeile unter der Maus
+
 **Auto Sprint** (Yoshi › General)
 - Immer sprinten beim Laufen, optional mit eigener Umschalt-Taste
 
@@ -105,7 +108,7 @@ die Prism-Instanz von selbst neu.
 **Experimentation Table** (Inventory › Menus)
 - Chronomatron: die nächste Farbe grün markiert (optional die übernächste blau)
 - Ultrasequencer: die Zahlen bleiben sichtbar, der nächste Klick grün, der übernächste blau
-- Prevent misclicks: falsche Klicks werden blockiert (Bass-Ton)
+- Prevent misclicks: nur der Klick auf das nächste richtige Feld geht durch, alles andere wird blockiert (Bass-Ton), auch Doppelklicks und Klicks, während das Muster noch läuft
 - Superpairs: aufgedeckte Karten merken sich ihr Item (mit Buch-Level), bekannte Paare grün, Power-ups lila, gefundene Paare abgedunkelt mit ✔; Hover zeigt den Wert und eine Linie zum Partner
 - Optional: in Superpairs andere verdeckte Karten blockieren, wenn der Partner der ersten Karte bekannt ist (Shift+Klick geht immer)
 - Panel „Superpairs Run“: die in diesem Spiel gefundenen Paare nach Preis
@@ -140,6 +143,7 @@ die Prism-Instanz von selbst neu.
 **Voidgloom Helper** (Enderman Slayer, wie bei SkyHanni)
 - Beacon (Yang Glyph): der Boss mit Beacon in der Hand wird umrandet, fliegende Beacons markiert, gelandete Beacons bekommen eine Box, einen 5-Sekunden-Countdown bis zur Explosion, eine Linie und einen „BEACON“-Alarm
 - Nukekubi-Schädel werden golden markiert, optional mit Linie
+- Beam-Phase: Countdown am Boss, wie lange sie noch dauert
 
 **Boss Focus**
 - Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar, nur der Teil, der gerade IMMUNE ist, wird mit durchsichtig; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst; beim Sven Packmaster T4 gehen Linie und Markierung in der Welpen-Phase auf die Welpen, solange der Boss geschützt ist (bei 100 % wird er durchsichtig)
@@ -151,7 +155,7 @@ die Prism-Instanz von selbst neu.
 - Panel mit deinem ausgewählten RNG-Drop: Fortschritt in Prozent, XP und ungefähr wie viele Bosse noch fehlen
 - Einmal das RNG-Meter-Menü öffnen (oder einen Drop auswählen), danach liest es die XP nach jedem Boss aus dem Chat
 - Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft); kennt die Preise aller Slayer-Drops (Runen, Bücher, Dyes, Pets ...) und zeigt den Wert im Titel; der Titel ploppt mit Glanz-Effekt rein (Regenbogen bei RNGesus), mit Item-Icon in Seltenheitsfarbe, hochzählendem Preis und Magic Find; Drops ohne bekannten Preis (z. B. Tränke) bekommen keinen Titel
-- Drop-Animation (wie Skyblocker) bei jedem Drop ab 10M (einstellbar, 0 = Skyblockers Item-Liste): dazu derselbe Drop-Titel mit Item und Preis an der Position der Alert-Titel; kommen mehrere Drops auf einmal, gibt es Animation und Titel nur für den wertvollsten
+- Drop-Animation (wie Skyblocker) bei jedem Drop ab 10M, auch bei Diana (einstellbar, 0 = Skyblockers Item-Liste): dazu derselbe Drop-Titel mit Item und Preis an der Position der Alert-Titel; kommen mehrere Drops auf einmal, gibt es Animation und Titel nur für den wertvollsten
 
 **Item Value, Chest Value & Preise** (Inventory › Storage & Value, wie SkyHannis Estimated Item Value)
 - Beim Hovern über ein Item im Inventar: geschätzter Wert mit Aufschlüsselung (Basispreis, Recombobulator, Reforge-Stein, Hot Potato/Fuming, Sterne und Master Stars, Gemstones und freigeschaltete Slots, Enchantments einzeln, Scrolls, Skins, Runen ...)
@@ -180,7 +184,7 @@ die Prism-Instanz von selbst neu.
 - Zeigt, wie lange „Smoldering Polarization“ (Re-heated Gummy Polar Bear) noch läuft, rot blinkend „Expired“ wenn abgelaufen
 - Startet automatisch beim Essen (+1 Stunde pro Bär), läuft nur auf SkyBlock weiter, bleibt über Neustarts gespeichert
 - Gleicht sich automatisch ab, wenn du `/effects` öffnest; sonst von Hand: `/yoshi gummy <Minuten>`
-- Mit „Only in slayer areas“ nur in den Slayer-Gebieten sichtbar (alle Slayer)
+- Mit „Only in slayer areas“ nur mit einer Slayer-Quest im Gebiet dieses Slayers sichtbar
 
 **Deployables**
 - Zeigt, welche Deployables dich gerade buffen und wie lange noch: Power Orbs, Flares, Lanterns, Will-o'-wisp, Umberella, Black Hole
@@ -189,6 +193,7 @@ die Prism-Instanz von selbst neu.
 
 **Clean Particles**
 - Blendet alle Partikel aus, nur der lila Wirbel kurz bevor dein Slayer-Boss spawnt bleibt (als Vorwarnung)
+- Lässt im Hub auf Wunsch die Diana-Partikel an, die SBO nutzt (Burrows, Guesses, Lynx)
 
 **Etherwarp Overlay** (Visuals › World)
 - Box auf dem Block, zu dem dich Etherwarp bringt: beim Schleichen mit AOTE/AOTV mit Etherwarp Merger oder mit der Etherwarp Conduit
@@ -223,6 +228,7 @@ die Prism-Instanz von selbst neu.
 | `/yoshi testdrop [Item]` | Drop-Animation zur Vorschau abspielen |
 | `/yoshi experiments reset` | Profit-Tracker der Experimentation Table zurücksetzen |
 | `/yoshi craft <Item> [Anzahl]` | Ziel des Craft Helpers setzen (`/yoshi craft clear` entfernt es) |
+| `/cake` | Besucht die Insel von ReZ_Yoshi (`/visit ReZ_Yoshi`) |
 | `/yoshi update` | Sucht nach der neuesten Version und lädt sie direkt herunter (wird beim Schließen von Minecraft installiert) |
 | `/yoshi report` | Bug-Report speichern: Yoshis Infos der letzten 10 Minuten in eine Datei (ohne Spieler-Chat), zum Verschicken an ReZ_Yoshi |
 
@@ -231,7 +237,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.54.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.54.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.56.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.56.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
