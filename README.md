@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.60.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.60.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.27.5.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.27.5.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -155,7 +155,7 @@ die Prism-Instanz von selbst neu.
 **RNG Meter**
 - Panel mit deinem ausgewählten RNG-Drop: Fortschritt in Prozent, XP und ungefähr wie viele Bosse noch fehlen
 - Einmal das RNG-Meter-Menü öffnen (oder einen Drop auswählen), danach liest es die XP nach jedem Boss aus dem Chat
-- Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft); kennt die Preise aller Slayer-Drops (Runen, Bücher, Dyes, Pets ...) und zeigt den Wert im Titel; der Titel ploppt mit Glanz-Effekt rein (Regenbogen bei RNGesus), mit Item-Icon in Seltenheitsfarbe, hochzählendem Preis und Magic Find; Drops ohne bekannten Preis (z. B. Tränke) bekommen keinen Titel
+- Optional: großer Titel bei seltenen Drops (standardmäßig aus), nur ab einem einstellbaren Mindestwert (Standard 1M, wie bei Skysoft); kennt die Preise aller Slayer-Drops (Runen, Bücher, Dyes, Pets ...) und zeigt den Wert im Titel; der Itemname knallt riesig rein (z. B. „Chimera!“) in seiner Farbe (Regenbogen bei RNGesus), darunter der hochzählende Preis und das Magic Find; Drops ohne bekannten Preis (z. B. Tränke) bekommen keinen Titel
 - Drop-Animation (wie Skyblocker) bei jedem Drop ab 10M, auch bei Diana (einstellbar, 0 = Skyblockers Item-Liste): dazu derselbe Drop-Titel mit Item und Preis an der Position der Alert-Titel; kommen mehrere Drops auf einmal, gibt es Animation und Titel nur für den wertvollsten
 
 **Item Value, Chest Value & Preise** (Inventory › Storage & Value, wie SkyHannis Estimated Item Value)
@@ -210,6 +210,7 @@ die Prism-Instanz von selbst neu.
 
 **Design**
 - Akzentfarbe per RGB-Regler oder Farbfeld, optional Regenbogen oder eigene Farbe pro Slayer
+- Saubere Schrift (Inter) in allen Overlays, unter Look → HUD Font auf die Minecraft-Schrift umstellbar
 - Hintergrundfarbe per RGB, Deckkraft bis komplett transparent, Rahmen ein-/ausblendbar
 
 **HUD-Editor**
@@ -233,12 +234,12 @@ die Prism-Instanz von selbst neu.
 | `/yoshi update` | Sucht nach der neuesten Version und lädt sie direkt herunter (wird beim Schließen von Minecraft installiert) |
 | `/yoshi report` | Bug-Report speichern: Yoshis Infos der letzten 10 Minuten in eine Datei (ohne Spieler-Chat), zum Verschicken an ReZ_Yoshi |
 
-Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), in der Mitte die Einstellungen als Karten mit Schalter und rechts die Optionen der angeklickten Einstellung. Einfach lostippen durchsucht alle Einstellungen, Treffer im Namen stehen oben. Es gibt das Menü auch über **Mod Menu → Yoshi → Zahnrad**.
+Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), in der Mitte die Einstellungen als Karten mit Schalter und rechts die Optionen der angeklickten Einstellung. Einfach lostippen durchsucht alle Einstellungen, Treffer im Namen stehen oben. Alle Befehle stehen auch im Menü unter Yoshi → Commands, ein Klick schreibt sie in den Chat. Es gibt das Menü auch über **Mod Menu → Yoshi → Zahnrad**.
 
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.60.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.60.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.27.5.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.27.5.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
