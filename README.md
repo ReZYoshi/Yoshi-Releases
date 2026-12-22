@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.26.58.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.58.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.26.59.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.59.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -72,8 +72,8 @@ die Prism-Instanz von selbst neu.
 - Animationen: verschobene Items fliegen in ihren neuen Slot (auch von/zur Hotbar), neue Items ploppen auf, gedroppte oder verbrauchte Items schrumpfen weg
 
 **Custom Hotkeys** (Yoshi › Hotkeys)
-- Beliebig viele Hotkeys anlegen: Taste oder Maustaste (Mittelklick, Maus 4/5 ...) + Befehl (z. B. `/warp hub`) oder Chat-Text, einzeln an/aus, funktioniert nur im Spiel (nicht in Menüs/Chat)
-- **Second Keys**: zweite Taste für eine normale Aktion (Rechtsklick, Linksklick, Springen, Sneaken, Hotbar 1–9 ...), z. B. Teleportieren auch auf F; die normale Taste geht weiter, auf Wunsch nur mit dem Aspect of the Void / End in der Hand
+- Beliebig viele Hotkeys anlegen: Taste oder Maustaste (Links-, Rechts-, Mittelklick, Maus 4/5 ...) + Befehl (z. B. `/warp hub`) oder Chat-Text, einzeln an/aus, funktioniert nur im Spiel (nicht in Menüs/Chat)
+- **Second Keys**: zweite Taste für eine normale Aktion (Rechtsklick, Linksklick, Springen, Sneaken, Hotbar 1–9 ...), z. B. Teleportieren auch auf F; die normale Taste geht weiter, auf Wunsch nur mit dem Aspect of the Void / End in der Hand oder zusätzlich zur normalen Funktion der Taste
 
 **Item Lock & Clean Inventory** (Inventory)
 - Gesperrte Items lassen sich auch nicht verkaufen (NPC-Shops; „Sell Inventory Now“ nur, wenn ein gesperrtes Bazaar-Material dabei ist; Shift+Klick verkauft trotzdem), salvagen, auktionieren oder traden
@@ -238,7 +238,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.26.58.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.58.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.26.59.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.26.59.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
