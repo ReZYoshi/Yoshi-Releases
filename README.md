@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.34.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.34.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.34.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.34.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -156,10 +156,10 @@ die Prism-Instanz von selbst neu.
 - Cocoon-Countdown über jedem Cocoon mit dem Namen des Mobs darüber; optional als eigenes HUD-Panel mit Restzeit (im HUD-Editor verschiebbar)
 
 **Clean Boss Names**
-- Eine kurze Zeile über Slayer-Bossen und Minibossen (HP und Status) statt Hypixels Textblock; Name und Restzeit optional
+- Eine kurze Zeile direkt über dem Kopf von Slayer-Bossen und Minibossen (HP, Effekte und Status) statt Hypixels Textblock; Name und Restzeit optional
 
 **Fire Pit Marks**
-- Inferno Demonlord: Fire Pits neben dir rot markiert, mit oranger Vorwarnung, bevor sie brennen
+- Inferno Demonlord: Die Blöcke der Fire Pits neben dir werden rot, schon während sie entstehen
 
 **Clean Damage & Compact Damage Numbers**
 - Clean Damage: nur noch die Haupttreffer (Crits) als Schadenszahl, ohne Cleave, Fire Aspect, Venomous und Schaden auf dich selbst; optional auch graue Treffer ohne Crit
@@ -252,7 +252,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.34.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.34.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.34.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.34.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
