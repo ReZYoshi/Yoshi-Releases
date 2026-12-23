@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.28.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.28.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.29.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.29.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -64,7 +64,7 @@ die Prism-Instanz von selbst neu.
 **Search Overlay** (Inventory › Menus)
 - Ersetzt das Such-Schild im Bazaar, Auktionshaus, Museum, Pet-Menü, Bestiary, RNG Meter, Rezeptbuch und weiteren Menüs durch ein Suchfenster
 - Vorschläge mit Icon und Rarity-Farbe beim Tippen, immer nur das, was man in dem Menü finden kann (im Bazaar und Auktionshaus nur, was dort wirklich verkauft wird; im Museum auch Sets)
-- Pet-Menü und Hunting Box: einmal alle Seiten öffnen, danach werden nur noch deine eigenen vorgeschlagen
+- Pet-Menü, Accessory Bag, Abiphone und Hunting Box: einmal alle Seiten öffnen, danach werden nur noch deine eigenen vorgeschlagen
 - Deine letzten 3 Suchen pro Ort, mit × löschbar; Pfeiltasten + Enter, Tab übernimmt einen Vorschlag, Esc bricht ab
 
 **Inventory HUD** (Inventory)
@@ -145,8 +145,8 @@ die Prism-Instanz von selbst neu.
 **Voidgloom Helper** (Enderman Slayer, wie bei SkyHanni)
 - Beacon (Yang Glyph): der Boss mit Beacon in der Hand wird umrandet, fliegende Beacons markiert, gelandete Beacons bekommen eine Box, einen 5-Sekunden-Countdown bis zur Explosion, eine Linie und einen „BEACON“-Alarm
 - Nukekubi-Schädel werden golden markiert, optional mit Linie
-- Hitphase: ein Panel zeigt, wie viele Hits noch fehlen, bis der Boss wieder Schaden bekommt (nur in der Phase sichtbar, im HUD-Editor verschiebbar)
-- Beam-Phase: Countdown am Boss, wie lange sie noch dauert
+- Boss-Panel: zeigt je nach Phase die fehlenden Hits, die Boss-HP oder wie lange die Beams noch dauern (im HUD-Editor verschiebbar)
+- Beam-Phase: zusätzlich ein Countdown direkt am Boss
 
 **Boss Focus**
 - Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar, nur der Teil, der gerade IMMUNE ist, wird mit durchsichtig; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst; beim Sven Packmaster T4 gehen Linie und Markierung in der Welpen-Phase auf die Welpen, solange der Boss geschützt ist (bei 100 % wird er durchsichtig)
@@ -240,7 +240,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.28.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.28.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.29.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.29.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
