@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.28.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.28.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.28.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.28.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -62,8 +62,9 @@ die Prism-Instanz von selbst neu.
 - In Menüs an der Titelzeile verschiebbar, Strg+Mausrad ändert die Größe, × schließt ihn
 
 **Search Overlay** (Inventory › Menus)
-- Ersetzt das Such-Schild im Bazaar, Auktionshaus und Museum durch ein Suchfenster
-- Vorschläge mit Icon und Rarity-Farbe beim Tippen (im Bazaar und im Auktionshaus nur, was dort wirklich verkauft wird)
+- Ersetzt das Such-Schild im Bazaar, Auktionshaus, Museum, Pet-Menü, Bestiary, RNG Meter, Rezeptbuch und weiteren Menüs durch ein Suchfenster
+- Vorschläge mit Icon und Rarity-Farbe beim Tippen, immer nur das, was man in dem Menü finden kann (im Bazaar und Auktionshaus nur, was dort wirklich verkauft wird; im Museum auch Sets)
+- Pet-Menü und Hunting Box: einmal alle Seiten öffnen, danach werden nur noch deine eigenen vorgeschlagen
 - Deine letzten 3 Suchen pro Ort, mit × löschbar; Pfeiltasten + Enter, Tab übernimmt einen Vorschlag, Esc bricht ab
 
 **Inventory HUD** (Inventory)
@@ -239,7 +240,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.28.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.28.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.28.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.28.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
