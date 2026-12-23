@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.29.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.29.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.30.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.30.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -109,9 +109,9 @@ die Prism-Instanz von selbst neu.
 
 **Experimentation Table** (Inventory › Menus)
 - Chronomatron: die nächste Farbe grün markiert (optional die übernächste blau)
-- Ultrasequencer: die Zahlen bleiben sichtbar, der nächste Klick grün, der übernächste blau
+- Ultrasequencer: die Zahlen bleiben sichtbar, der nächste Klick grün, der übernächste blau, geklickte Felder sehen wieder wie Glas aus
 - Prevent misclicks: nur der Klick auf das nächste richtige Feld geht durch, alles andere wird blockiert (Bass-Ton), auch Doppelklicks und Klicks, während das Muster noch läuft
-- Superpairs: aufgedeckte Karten merken sich ihr Item (mit Buch-Level), bekannte Paare grün, Power-ups lila, gefundene Paare abgedunkelt mit ✔; Hover zeigt den Wert und eine Linie zum Partner
+- Superpairs: aufgedeckte Karten merken sich ihr Item (mit Buch-Level), bekannte Paare grün, Power-ups lila, gefundene Paare abgedunkelt mit ✔; Hover zeigt den Wert und eine Linie zum Partner; das Glas bleibt beim Klicken nicht mehr am Cursor hängen
 - Optional: in Superpairs andere verdeckte Karten blockieren, wenn der Partner der ersten Karte bekannt ist (Shift+Klick geht immer)
 - Panel „Superpairs Run“: die in diesem Spiel gefundenen Paare nach Preis
 - Profit-Tracker „Experiments“: alle geclaimten Belohnungen, Enchanting XP, Bonus Charges (Bits), minus die XP-Bottles aus „Bottles of Enchanting“; Session und Total
@@ -139,7 +139,7 @@ die Prism-Instanz von selbst neu.
 **Held Item & Player Size** (Visuals › Player & Camera)
 - Item in der Hand frei verschieben, drehen und skalieren (Ego-Sicht und die große Hand in F5)
 - „Edit Held Item“: Item live per Drag & Drop verschieben (folgt genau der Maus), drehen (Rechtsklick ziehen), nach vorne/hinten (Mittelklick oder Shift+Linksklick) und skalieren (Mausrad); mit Undo/Redo (Strg+Z / Strg+Y), Revert und Reset
-- Swing-Animation schneller/langsamer, optional ohne Haste-Einfluss
+- Swing-Animation schneller/langsamer, optional ohne Haste-Einfluss; einstellbar, wie weit das Item zur Mitte wandert (bis „auf der Stelle“) und wie stark es kippt
 - Eigenes Spielermodell breiter/schmaler und größer/kleiner, nur für dich sichtbar
 
 **Voidgloom Helper** (Enderman Slayer, wie bei SkyHanni)
@@ -240,7 +240,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.29.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.29.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.30.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.30.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
