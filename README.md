@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.30.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.30.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.31.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.31.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -149,7 +149,8 @@ die Prism-Instanz von selbst neu.
 - Beam-Phase: zusätzlich ein Countdown direkt am Boss
 
 **Boss Focus**
-- Während dein Boss lebt, werden andere Mobs durchsichtig (15–70 % sichtbar, wie bei SkyHanni, nie ganz unsichtbar), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar, nur der Teil, der gerade IMMUNE ist, wird mit durchsichtig; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst; beim Sven Packmaster T4 gehen Linie und Markierung in der Welpen-Phase auf die Welpen, solange der Boss geschützt ist (bei 100 % wird er durchsichtig)
+- Während dein Boss lebt, werden andere Mobs durchsichtig (0–70 % sichtbar, bei 0 % sind sie ganz weg), auch die Bosse anderer Spieler, optional auch andere Spieler. Dein Boss (auch die Dämonen des Inferno Demonlord) bleibt sichtbar, nur der Teil, der gerade IMMUNE ist, wird mit durchsichtig; beim Sven Packmaster T5 bleibt nur der Wolf sichtbar und umrandet, den du gerade treffen musst; beim Sven Packmaster T4 gehen Linie und Markierung in der Welpen-Phase auf die Welpen, solange der Boss geschützt ist (bei 100 % wird er durchsichtig)
+- Abschaltbar: ob auch die Teile deines Bosses verschwinden, die du gerade nicht treffen kannst („Also boss parts you can't hit right now“)
 - Namensschilder der durchsichtigen Mobs und Spieler werden mit durchsichtig
 - Cocoon-Ping auch für Minibosse, Ghast-Sound beim Blaze Slayer stummschaltbar
 - Cocoon-Countdown über jedem Cocoon mit dem Namen des Mobs darüber; optional als eigenes HUD-Panel mit Restzeit (im HUD-Editor verschiebbar)
@@ -240,7 +241,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.30.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.30.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.31.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.31.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
