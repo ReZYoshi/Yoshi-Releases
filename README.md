@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.34.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.34.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.35.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.35.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -218,6 +218,11 @@ die Prism-Instanz von selbst neu.
 **Pause bei Inaktivität**
 - Session-Zeit, Quest-Zeit und die Uptime vom Profit-Tracker pausieren, wenn du eine Weile nichts tötest (einstellbar, Standard 60 s); im Panel steht dann „Paused“
 
+**Hide Screen Effects**
+- Kein Wabern und kein grünes Overlay mehr, wenn du Nausea hast (z. B. in Dungeons)
+- Auf Wunsch auch ohne den schwarzen Nebel von Blindness und das pulsierende Dunkel von Darkness (beides ab Werk aus)
+- Ändert nur die Anzeige, den Effekt selbst hast du weiterhin
+
 **Less Fire**
 - Keine Flammen mehr an deiner eigenen Spielfigur und kein Feuer-Overlay auf dem Bildschirm, wenn du brennst
 - Feuerblöcke (z. B. die Fire Pits vom Blaze Slayer) werden als flacher roter Boden angezeigt (eingebautes Resourcepack, lädt beim Schließen des Menüs kurz neu)
@@ -252,7 +257,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.34.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.34.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.35.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.35.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
