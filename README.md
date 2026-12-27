@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.35.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.35.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.35.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.35.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -59,6 +59,7 @@ die Prism-Instanz von selbst neu.
 - In Menüs: Mausrad scrollt, Klick auf eine Zeile kopiert die fehlende Menge und öffnet die Bazaar- oder AH-Suche; Meldung, sobald alles da ist
 - Kosten mit Insta Buy und Buy Order: Gesamtkosten, was du mit deinen Items noch zahlen musst, Verkaufspreis des fertigen Items und Profit
 - Zutaten, die billiger zu kaufen als zu craften sind, werden gekauft statt aufgelöst
+- Zutaten, die es nicht im Bazaar gibt (z. B. Block of Iron, Sticks, Truhen), werden bis zum Material aufgelöst
 - In Menüs an der Titelzeile verschiebbar, Strg+Mausrad ändert die Größe, × schließt ihn
 
 **Search Overlay** (Inventory › Menus)
@@ -257,7 +258,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.35.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.35.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.35.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.35.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
