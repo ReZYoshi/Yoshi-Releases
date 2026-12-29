@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.35.3.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.35.3.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.36.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.36.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -203,7 +203,8 @@ die Prism-Instanz von selbst neu.
 
 **Deployables**
 - Zeigt, welche Deployables dich gerade buffen und wie lange noch: Power Orbs, Flares, Lanterns, Will-o'-wisp, Umberella, Black Hole
-- Zählt auch die von anderen Spielern, solange du in Reichweite bist; pro Art nur das stärkste (z. B. SOS statt Alert Flare)
+- „Whose“: deine eigenen gehen vor (Standard), nur deine eigenen, oder von allen das stärkste pro Art (z. B. SOS statt Alert Flare)
+- Jede Art einzeln ausschaltbar, z. B. Alert Flares oder Lanterns
 - Flares haben keinen Timer im Namen: ihre Zeit zählt ab dem Moment, in dem du sie siehst
 
 **Clean Particles**
@@ -258,7 +259,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.35.3.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.35.3.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.36.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.36.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
