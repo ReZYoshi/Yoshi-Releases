@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.37.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.37.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.38.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.38.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -111,6 +111,7 @@ die Prism-Instanz von selbst neu.
 **Experimentation Table** (Inventory › Menus)
 - Chronomatron: die nächste Farbe grün markiert (optional die übernächste blau)
 - Ultrasequencer: die Zahlen bleiben sichtbar, der nächste Klick grün, der übernächste blau, geklickte Felder sehen wieder wie Glas aus
+- Alert „MAX CLICKS!“, sobald Chronomatron oder Ultrasequencer keine weiteren Bonus-Klicks für Superpairs mehr geben (je nach Stufe und benutzten Metaphysical Serums)
 - Prevent misclicks: nur der Klick auf das nächste richtige Feld geht durch, alles andere wird blockiert (Bass-Ton), auch Doppelklicks und Klicks, während das Muster noch läuft
 - Superpairs: aufgedeckte Karten merken sich ihr Item (mit Buch-Level), bekannte Paare grün, Power-ups lila, gefundene Paare abgedunkelt mit ✔; Hover zeigt den Wert und eine Linie zum Partner; das Glas bleibt beim Klicken nicht mehr am Cursor hängen
 - Optional: in Superpairs andere verdeckte Karten blockieren, wenn der Partner der ersten Karte bekannt ist (Shift+Klick geht immer)
@@ -260,7 +261,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.37.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.37.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.38.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.38.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
