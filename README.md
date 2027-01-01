@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.41.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.41.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.43.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.43.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -84,6 +84,7 @@ die Prism-Instanz von selbst neu.
 - Trank-Effekte (HUD und neben dem Inventar), den Rezeptbuch-Button und den Offhand-Slot ausblenden
 - **Equipment im Inventar**: Necklace, Cloak, Belt und Gloves als Spalte links vom Crafting-Feld (statt des Offhand-Slots), mit Rarity und Tooltip; Klick öffnet `/equipment`. Wird aus `/equipment`, Equipment Sets und dem Loadouts-Menü gelesen und folgt Loadout-Wechseln sofort (einmal `/eq` öffnen, damit Yoshi dein Equipment kennt)
 - Schloss-Symbol bleibt auch bei Rüstung mit Reactive-Skin stehen
+- **Inventory Buttons** (Inventory › Menus, standardmäßig aus): kleine Knöpfe rund ums Inventar und unter dem Crafting-Feld, die einen Befehl ausführen (`/pets`, `/wardrobe`, `/bz`, `/warp hub` ...). Im Editor auf ein **+** klicken, Befehl eintippen, fertig: das passende Icon kommt von selbst oder du suchst eins aus. Ziehen verschiebt, Startset mit 15 Knöpfen inklusive, auf Wunsch auch in Kisten und anderen Menüs; Rechtsklick auf einen Knopf öffnet den Editor
 - **Slot Binding**: einen Inventar-Slot an einen Hotbar-Slot binden (über dem Slot **B** halten, zum anderen Slot ziehen, loslassen); Shift+Linksklick auf einen der beiden tauscht die Items. B kurz drücken löst die Bindung
 
 **Keep Cursor Position** (Inventory)
@@ -209,6 +210,10 @@ die Prism-Instanz von selbst neu.
 - Gleicht sich automatisch ab, wenn du `/effects` öffnest; sonst von Hand: `/yoshi gummy <Minuten>`
 - Mit „Only in slayer areas“ nur mit einer Slayer-Quest im Gebiet dieses Slayers sichtbar
 
+**Item Timer Bars**
+- Balken unter dem Item, der abläuft, solange der Effekt hält: Weird Tuba, Weirder Tuba und deine eigenen Power Orbs, Flares, Lanterns, Will-o'-wisp, Umberella und Black Hole
+- In der Hotbar, im Inventar und im Inventory HUD; grau heißt: steht noch, aber du bist zu weit weg
+
 **Deployables**
 - Zeigt, welche Deployables dich gerade buffen und wie lange noch: Power Orbs, Flares, Lanterns, Will-o'-wisp, Umberella, Black Hole
 - „Whose“: deine eigenen gehen vor (Standard), nur deine eigenen, oder von allen das stärkste pro Art (z. B. SOS statt Alert Flare)
@@ -273,7 +278,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.41.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.41.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.43.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.43.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
