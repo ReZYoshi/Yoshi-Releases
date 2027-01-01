@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.41.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.41.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.41.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.41.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -187,6 +187,7 @@ die Prism-Instanz von selbst neu.
 - **Minion Value** im Minion-Menü: Wert des Lagers; mit Budget/Enchanted Hopper auch die Coins im Hopper. Storage-Kisten neben dem Minion werden mitgerechnet, sobald du sie einmal geöffnet hast (wie bei SkyHanni)
 - **Sack Value** im Sack-Menü: Wert jedes Items und des ganzen Sacks, dazu alle Sacks zusammen; auf den Slots steht die gelagerte Menge, Items, die du nicht hast, sind abgedunkelt, volle rot. In „Sack of Sacks“ deine wertvollsten Sack-Items, ein Klick auf eins öffnet direkt seinen Sack
 - **Crown of Avarice**: die gesammelten Coins zählen mit (Preis der günstigsten Crown mit mindestens so vielen Coins)
+- **Midas' Sword & Midas Staff**: das bezahlte Gebot zählt mit, bis zur Grenze, ab der es keinen Bonus mehr gibt (auch nachgezahlte Coins)
 
 **Slayer Profit Tracker** (wie bei SkyHanni)
 - Zählt Slayer-Drops (Inventar, Sacks und Attribute Shards mit Basar-Preis), Mob-Kill-Coins, Spawn-Kosten und Bosse pro Slayer-Tier
@@ -272,7 +273,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.41.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.41.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.41.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.41.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
