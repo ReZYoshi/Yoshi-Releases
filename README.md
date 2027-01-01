@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.39.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.39.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.40.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.40.0.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -31,6 +31,7 @@ die Prism-Instanz von selbst neu.
 - Session-Stats: Bosse (+ pro Stunde), Quest-Zeit, Session-Zeit
 - Slayer-Level: XP bis zum nächsten Level, wie viele Bosse noch fehlen und ein Fortschrittsbalken (nach dem ersten Boss, pro Profil; lernt, wie viel XP ein Boss gibt, und rechnet den XP-Bonus von Mayor und Minister wie Aatrox automatisch ein)
 - Umschaltbar auf Total (alle Bosse und die gesamte Zeit pro Slayer-Stufe): Knöpfe im Inventar oder im Menü
+- Bestzeit: schnellster Boss-Kill der Session und insgesamt, pro Slayer und Stufe (abschaltbar)
 - Kleines Extra-Panel „13 kills to spawn“ für die Bildschirmmitte: zeigt „Boss spawning!“, sobald alle Kills erledigt sind, und verschwindet, wenn der Boss da ist
 
 **Slayer Alerts und Boss Highlight**
@@ -117,6 +118,7 @@ die Prism-Instanz von selbst neu.
 - Optional: in Superpairs andere verdeckte Karten blockieren, wenn der Partner der ersten Karte bekannt ist (Shift+Klick geht immer)
 - Panel „Superpairs Run“: die in diesem Spiel gefundenen Paare nach Preis
 - Profit-Tracker „Experiments“: alle geclaimten Belohnungen, Enchanting XP, Bonus Charges (Bits), minus die XP-Bottles aus „Bottles of Enchanting“; Session und Total
+- Kennt auch die Preise von Pets und Dyes; was gerade niemand handelt, steht als „not sold“ in der Liste
 
 **Compact Hearts & Hide Armor Bar** (Visuals › HUD)
 - Herzen in einer Reihe (10 Herzen), die sich prozentual zu deinem Leben leeren, statt vieler Reihen; Rüstungsleiste ausblendbar
@@ -220,6 +222,7 @@ die Prism-Instanz von selbst neu.
 
 **Pause bei Inaktivität**
 - Session-Zeit, Quest-Zeit und die Uptime vom Profit-Tracker pausieren, wenn du eine Weile nichts tötest (einstellbar, Standard 60 s); im Panel steht dann „Paused“
+- Die Zeit ohne Fortschritt bis zur Pause wird wieder abgezogen, AFK-Zeit zählt also nicht mit
 
 **Hide Screen Effects**
 - Kein Wabern und kein grünes Overlay mehr, wenn du Nausea hast (z. B. in Dungeons)
@@ -229,6 +232,9 @@ die Prism-Instanz von selbst neu.
 **Less Fire**
 - Keine Flammen mehr an deiner eigenen Spielfigur und kein Feuer-Overlay auf dem Bildschirm, wenn du brennst
 - Feuerblöcke (z. B. die Fire Pits vom Blaze Slayer) werden als flacher roter Boden angezeigt (eingebautes Resourcepack, lädt beim Schließen des Menüs kurz neu)
+
+**Steady Head Skins**
+- Animierte Skins (Helme, Pets, Minions, Power Orbs, Backpacks) zeigen beim Wechsel nicht mehr kurz den Steve-Kopf
 
 **Design**
 - Akzentfarbe per RGB-Regler oder Farbfeld, optional Regenbogen oder eigene Farbe pro Slayer
@@ -262,7 +268,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.39.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.39.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.40.0.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.40.0.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
