@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.44.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.44.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.45.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.45.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -86,6 +86,7 @@ die Prism-Instanz von selbst neu.
 - Schloss-Symbol bleibt auch bei Rüstung mit Reactive-Skin stehen
 - **Inventory Buttons** (Inventory › Menus, standardmäßig aus): kleine Knöpfe rund ums Inventar und unter dem Crafting-Feld, die einen Befehl ausführen (`/pets`, `/wardrobe`, `/bz`, `/warp hub` ...). Im Editor auf ein **+** klicken, Befehl eintippen, fertig: das passende Icon kommt von selbst oder du suchst eins aus. Ziehen verschiebt, Startset mit 15 Knöpfen inklusive, auf Wunsch auch in Kisten und anderen Menüs; Rechtsklick auf einen Knopf öffnet den Editor
 - **Attribute Guide** (Inventory › Menus): Panel neben dem Attribute Menu, der Hunting Box und den Shards im Bazaar mit den günstigsten Attributen zum Leveln (nächstes Level oder bis Max, Insta Buy oder Buy Order). Linksklick auf eine Zeile sucht den Shard im Bazaar und kopiert die Anzahl, Rechtsklick nimmt das andere Ziel. Einmal alle Seiten von `/am` öffnen, das Panel sagt, welche noch fehlen; eigene Shards werden abgezogen, in Edit HUD verschiebbar
+- **Hunting Box Value**: in der Hunting Box zeigt dasselbe Panel, was deine Shards wert sind (alle Seiten zusammen, Sell Offer oder Insta Sell) und wie viel davon du nicht mehr brauchst. Klick auf eine Zeile blättert zur Seite des Shards (eine Seite pro Klick, im Guide mit Shift), beim Drüberfahren wird das Item markiert. Auf den Items steht im Attribute Menu das Level, in der Hunting Box die Anzahl
 - **Slot Binding**: einen Inventar-Slot an einen Hotbar-Slot binden (über dem Slot **B** halten, zum anderen Slot ziehen, loslassen); Shift+Linksklick auf einen der beiden tauscht die Items. B kurz drücken löst die Bindung
 
 **Keep Cursor Position** (Inventory)
@@ -281,7 +282,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.44.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.44.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.45.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.45.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
