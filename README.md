@@ -4,7 +4,7 @@ Kleine Client-Mod für **Hypixel SkyBlock** auf **Minecraft 26.2 (Fabric)**.
 
 ## ⬇️ Download
 
-**[yoshi-2.43.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.43.1.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
+**[yoshi-2.44.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.44.2.jar)** und die `.jar` direkt in den `mods`-Ordner legen.
 
 > ⚠️ **Nicht** den grünen Knopf „Code → Download ZIP“ benutzen: Die `Yoshi-main.zip` ist nur der Quellcode und
 > funktioniert im `mods`-Ordner nicht. Falls sie dort liegt, löschen und stattdessen die `.jar` von oben nehmen.
@@ -85,6 +85,7 @@ die Prism-Instanz von selbst neu.
 - **Equipment im Inventar**: Necklace, Cloak, Belt und Gloves als Spalte links vom Crafting-Feld (statt des Offhand-Slots), mit Rarity und Tooltip; Klick öffnet `/equipment`. Wird aus `/equipment`, Equipment Sets und dem Loadouts-Menü gelesen und folgt Loadout-Wechseln sofort (einmal `/eq` öffnen, damit Yoshi dein Equipment kennt)
 - Schloss-Symbol bleibt auch bei Rüstung mit Reactive-Skin stehen
 - **Inventory Buttons** (Inventory › Menus, standardmäßig aus): kleine Knöpfe rund ums Inventar und unter dem Crafting-Feld, die einen Befehl ausführen (`/pets`, `/wardrobe`, `/bz`, `/warp hub` ...). Im Editor auf ein **+** klicken, Befehl eintippen, fertig: das passende Icon kommt von selbst oder du suchst eins aus. Ziehen verschiebt, Startset mit 15 Knöpfen inklusive, auf Wunsch auch in Kisten und anderen Menüs; Rechtsklick auf einen Knopf öffnet den Editor
+- **Attribute Guide** (Inventory › Menus): Panel neben dem Attribute Menu, der Hunting Box und den Shards im Bazaar mit den günstigsten Attributen zum Leveln (nächstes Level oder bis Max, Insta Buy oder Buy Order). Linksklick auf eine Zeile sucht den Shard im Bazaar und kopiert die Anzahl, Rechtsklick nimmt das andere Ziel. Einmal alle Seiten von `/am` öffnen, das Panel sagt, welche noch fehlen; eigene Shards werden abgezogen, in Edit HUD verschiebbar
 - **Slot Binding**: einen Inventar-Slot an einen Hotbar-Slot binden (über dem Slot **B** halten, zum anderen Slot ziehen, loslassen); Shift+Linksklick auf einen der beiden tauscht die Items. B kurz drücken löst die Bindung
 
 **Keep Cursor Position** (Inventory)
@@ -138,6 +139,7 @@ die Prism-Instanz von selbst neu.
 **Rarity Overlay** (Inventory)
 - Farbiger Hintergrund hinter Items in Inventaren und der Hotbar je nach Rarität (Common bis Divine/Special), auch für Pets im Pets-Menü
 - Stile: Glow, Gradient, Round, Square, Border; Deckkraft einstellbar
+- Auch im Attribute Menu
 
 **Zoom** (Visuals › Player & Camera, wie Zoomify)
 - Zoom-Taste halten (oder umschalten): sanftes Reinzoomen, Stärke einstellbar (Standard 4x), mit dem Mausrad weiter bis 50x
@@ -254,6 +256,7 @@ die Prism-Instanz von selbst neu.
 - Alle Panels mit der Maus verschieben, Mausrad = Größe, Rechtsklick = Einstellungen dazu öffnen, Taste R = zurücksetzen
 - Im Menü oben links über den Button **Edit HUD** erreichbar (oder `/yoshi gui`)
 - Direkt aus der Option: „Edit position & size“ (oder „Move“ neben dem Schalter) öffnet Edit HUD mit genau diesem Element ausgewählt
+- Mit eigener Taste (Yoshi › Hotkeys › „Edit HUD Key“) jederzeit erreichbar, auch in offenen Menüs: das Menü bleibt dahinter sichtbar, dieselbe Taste oder Esc bringt dich zurück
 - Die Overlays behalten ihre Größe, wenn du Minecrafts GUI Scale änderst; nur in zu kleinen Fenstern werden sie kleiner (Visuals › HUD › **Keep Overlay Size**, abschaltbar)
 
 ## Befehle
@@ -278,7 +281,7 @@ Das Menü (`/yoshi`) hat links Kategorien (Slayer, Inventory, Visuals, Yoshi), i
 ## Installation
 
 1. Fabric Loader für Minecraft 26.2 und **Fabric API** installieren
-2. **[yoshi-2.43.1.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.43.1.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
+2. **[yoshi-2.44.2.jar herunterladen](https://github.com/ReZYoshi/Yoshi-Releases/raw/main/download/yoshi-2.44.2.jar)** (oder aus dem Ordner [`download`](download)) und in den `mods`-Ordner legen
 3. Optional: **Mod Menu** für den Einstellungs-Knopf in der Mod-Liste
 
 ## Fehler melden
